@@ -1,0 +1,118 @@
+.trip-page{
+    height:100vh;
+    background:#eaf2f7;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    font-family:Arial;
+    }
+    
+    
+    /* HEADER */
+    
+    .trip-header{
+    background:linear-gradient(135deg,#5a6cff,#7a4cff);
+    color:white;
+    padding:20px;
+    border-bottom-left-radius:25px;
+    border-bottom-right-radius:25px;
+    }
+    
+    
+    .trip-header p{
+    font-size:12px;
+    opacity:0.9;
+    }
+    
+    
+    /* STATS */
+    
+    .trip-stats{
+    display:flex;
+    gap:10px;
+    margin-top:15px;
+    }
+    
+    .stat{
+    flex:1;
+    padding:15px;
+    border-radius:15px;
+    color:white;
+    }
+    
+    .blue{
+    background:linear-gradient(#5a6cff,#4b59ff);
+    }
+    
+    .orange{
+    background:orange;
+    }
+    
+    
+    /* CARDS */
+    
+    .trip-container{
+    padding:15px;
+    }
+    
+    .trip-card{
+    background:white;
+    border-radius:15px;
+    padding:15px;
+    margin-bottom:15px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.08);
+    }
+    
+    
+    .trip-title{
+    font-weight:600;
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:10px;
+    }
+    
+    
+    .status{
+    background:#c9f7e3;
+    padding:4px 8px;
+    border-radius:8px;
+    font-size:12px;
+    color:green;
+    }
+    
+    
+    .trip-location{
+    font-size:14px;
+    margin-bottom:5px;
+    }
+    
+    
+    .trip-duration{
+    font-size:12px;
+    color:gray;
+    margin-bottom:5px;
+    }
+    
+    
+    /* Bottom Nav */
+    
+    .bottom-nav{
+    background:white;
+    display:flex;
+    justify-content:space-around;
+    padding:10px;
+    box-shadow:0 -2px 10px rgba(0,0,0,0.1);
+    }
+    
+    .bottom-nav a{
+    text-decoration:none;
+    color:gray;
+    font-size:12px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    }
+    
+    .bottom-nav .active{
+    color:#5a6cff;
+    }

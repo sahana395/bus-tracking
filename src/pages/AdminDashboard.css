@@ -1,0 +1,117 @@
+.admin-container{
+  display:flex;
+  height:100vh;
+  background:#f5f6fa;
+  }
+  
+  
+  .sidebar{
+  
+  width:220px;
+  
+  background:#1e293b;
+  
+  color:white;
+  
+  padding:20px;
+  
+  display:flex;
+  
+  flex-direction:column;
+  
+  gap:20px;
+  
+  }
+  
+  
+  .main{
+  
+  flex:1;
+  
+  padding:20px;
+  
+  }
+  
+  
+  .card{
+  
+  background:white;
+  
+  padding:20px;
+  
+  margin-bottom:20px;
+  
+  border-radius:10px;
+  
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+  
+  }
+  
+  
+  .card input{
+  
+  padding:10px;
+  
+  margin-right:10px;
+  
+  border-radius:6px;
+  
+  border:1px solid gray;
+  
+  }
+  
+  
+  .card button{
+  
+  padding:10px 20px;
+  
+  background:#2563eb;
+  
+  color:white;
+  
+  border:none;
+  
+  border-radius:6px;
+  
+  cursor:pointer;
+  
+  }
+  
+  
+  .gps-btn{
+  
+  background:green;
+  
+  }
+  
+  
+  .logout-btn{
+  
+  margin-top:auto;
+  
+  background:red;
+  
+  color:white;
+  
+  border:none;
+  
+  padding:10px;
+  
+  border-radius:6px;
+  
+  cursor:pointer;
+  
+  }
+  
+  
+  .map-card{
+  
+  background:white;
+  
+  padding:20px;
+  
+  border-radius:10px;
+  
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+  
+  }

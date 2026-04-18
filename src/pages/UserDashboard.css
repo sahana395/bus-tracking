@@ -1,0 +1,272 @@
+/* Full-page background similar to mobile UI */
+.user-dashboard-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  background: linear-gradient(135deg, #6c63ff, #8f5fff, #b86bff);
+  font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Main shell with three columns like the screenshot */
+.user-dashboard-shell {
+  width: 1100px;
+  max-width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* Single-page shell used for individual Profile / Trips / Notifications pages */
+.user-page-shell {
+  width: 380px;
+  max-width: 100%;
+}
+
+.user-panel {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 26px;
+  padding: 20px 18px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18);
+  display: flex;
+  flex-direction: column;
+}
+
+.user-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.user-panel-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.user-chip {
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #f1ecff;
+  color: #6c63ff;
+}
+
+/* Notification list */
+.notif-item {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 12px 12px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+}
+
+.notif-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: #6c63ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 18px;
+}
+
+.notif-content h4 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.notif-content p {
+  margin: 2px 0 0;
+  font-size: 11px;
+  color: #555;
+}
+
+.notif-meta {
+  margin-top: 6px;
+  font-size: 10px;
+  color: #999;
+}
+
+/* Trip history cards */
+.trip-badge-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 11px;
+}
+
+.pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+}
+
+.pill-green {
+  background: #e7fff3;
+  color: #1aaa64;
+}
+
+.pill-orange {
+  background: #fff2e2;
+  color: #ef8a34;
+}
+
+.trip-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+  font-size: 11px;
+}
+
+.trip-row-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.trip-row-bottom {
+  display: flex;
+  justify-content: space-between;
+  color: #777;
+}
+
+/* Profile panel */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.avatar-circle {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ffd66b, #ff9f6b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.profile-info h4 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.profile-info span {
+  font-size: 11px;
+  color: #666;
+}
+
+.profile-section-title {
+  font-size: 12px;
+  font-weight: 600;
+  margin: 10px 0 6px;
+}
+
+.assigned-bus-card {
+  background: #6c63ff;
+  color: #fff;
+  border-radius: 16px;
+  padding: 10px 12px;
+  font-size: 11px;
+}
+
+.switch-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 6px 0;
+  font-size: 11px;
+}
+
+.fake-switch {
+  width: 34px;
+  height: 18px;
+  border-radius: 999px;
+  background: #6c63ff;
+  display: flex;
+  align-items: center;
+  padding: 2px;
+}
+
+.fake-switch-knob {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  margin-left: auto;
+}
+
+.fake-switch.off {
+  background: #dee2e6;
+}
+
+.fake-switch.off .fake-switch-knob {
+  margin-left: 0;
+}
+
+.logout-row {
+  margin-top: auto;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.logout-btn {
+  border: none;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 12px;
+  background: #ff6b6b;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Bottom navigation between user pages */
+.user-bottom-nav {
+  margin-top: 18px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 999px;
+  padding: 8px 10px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  font-size: 12px;
+}
+
+.user-nav-item {
+  text-decoration: none;
+  color: #666;
+  padding: 6px 10px;
+  border-radius: 999px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.user-nav-item.active {
+  background: #6c63ff;
+  color: #fff;
+}
+
+/* Responsive: stack on small screens */
+@media (max-width: 900px) {
+  .user-dashboard-shell {
+    grid-template-columns: 1fr;
+  }
+}
+
